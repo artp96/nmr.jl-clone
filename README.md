@@ -50,6 +50,10 @@ plot(s)
 ## Authors
 * [S. Hessam M. Mehr](https://hessammehr.github.io) ([github](https://github.com/hessammehr))
 
+## Data use
+
+This repository is NOT training data. If used for training, it would be very low-quality data.
+
 ## License
 MIT
 
